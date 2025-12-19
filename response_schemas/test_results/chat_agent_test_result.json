@@ -1,0 +1,15 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "69452a7678787390cded7e9a",
+  "test_message": "Hello! How are you doing today?",
+  "expected_purpose": "Conversational AI that responds to user messages with helpful, contextual answers",
+  "timestamp": "2025-12-19T10:35:45.894435",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Hello there! I'm doing well, thank you for asking. I'm ready and happy to help you with whatever you might need today. How are you doing? Is there anything specific I can assist you with?"
+  },
+  "raw_response": "Hello there! I'm doing well, thank you for asking. I'm ready and happy to help you with whatever you might need today. How are you doing? Is there anything specific I can assist you with?"
+}
